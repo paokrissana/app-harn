@@ -24,6 +24,50 @@ calculators:
 The first two are deliberately one-sided in opposite directions — money out
 versus money back. See [CLAUDE.md](CLAUDE.md) for what is still to come.
 
+## Screenshots
+
+Taken from the running app at phone size. Shown in English for this README —
+the app itself opens in Thai.
+
+<table>
+  <tr>
+    <td align="center" valign="top">
+      <img src="docs/screenshots/home.png" width="200" alt="Home page: splitting tools and quick calculators in two groups"><br>
+      <sub>Home — tools grouped by the question they answer</sub>
+    </td>
+    <td align="center" valign="top">
+      <img src="docs/screenshots/percentage.png" width="200" alt="Percentage Calculator: 60% off 5,000, you pay 2,000"><br>
+      <sub>Percentage — answers as you type</sub>
+    </td>
+    <td align="center" valign="top">
+      <img src="docs/screenshots/vat.png" width="200" alt="VAT Calculator: 1,070 including VAT is 1,000 before it"><br>
+      <sub>VAT — taken back out by dividing, not subtracting</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <img src="docs/screenshots/sushi-counter.png" width="200" alt="Split Sushi: one person's plate counters with a running food total"><br>
+      <sub>Split Sushi — counting plates</sub>
+    </td>
+    <td align="center" valign="top">
+      <img src="docs/screenshots/sushi-result.png" width="200" alt="Split Sushi result: discount, service charge and VAT, then each person's share"><br>
+      <sub>Split Sushi — discount first, then service and VAT</sub>
+    </td>
+    <td align="center" valign="top">
+      <img src="docs/screenshots/taxi-result.png" width="200" alt="Split Taxi result: each passenger's share and how each stretch of the meter was shared"><br>
+      <sub>Split Taxi — each stretch shared by who was aboard</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <img src="docs/screenshots/group-order-result.png" width="200" alt="Split Group Order result: each person's share, and what is owed for shared plates"><br>
+      <sub>Split Group Order — with shared plates</sub>
+    </td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+
 ## Split Meal
 
 Work out how much you owe when **one** person pays the whole restaurant bill —
